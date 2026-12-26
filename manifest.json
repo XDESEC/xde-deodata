@@ -1,0 +1,37 @@
+{
+  "geosite": {
+    "file": "geosite.dat",
+    "sha256": "0a15fef5d3bbbb3e2a2e4b03c459e6d5a54f6575d806ae3feea69be9573631c8",
+    "sha256_file": "geosite.dat.sha256",
+    "size": 12702463
+  },
+  "hybrid_categories": 1596,
+  "loyalsoldier_categories": 1572,
+  "required_loyalsoldier": [
+    "GOOGLE-GEMINI",
+    "SOUNDCLOUD",
+    "YOUTUBE"
+  ],
+  "required_roscom": [
+    "ROSCOM-CATEGORY-ADS",
+    "ROSCOM-CATEGORY-RU",
+    "ROSCOM-WHITELIST"
+  ],
+  "roscom_added": 24,
+  "roscom_categories": 24,
+  "roscom_domains": {
+    "categories": 24,
+    "file": "roscom-domains.json",
+    "required_category_sizes": {
+      "roscom-category-ads": 2,
+      "roscom-category-ru": 60,
+      "roscom-whitelist": 465
+    },
+    "rules": 3129,
+    "sha256": "1805d2a9d5e5489fe13580ef252d1b63803ea1621d47f660d03b8cd8bf2ae94b",
+    "sha256_file": "roscom-domains.json.sha256",
+    "size": 81407
+  },
+  "sha256": "0a15fef5d3bbbb3e2a2e4b03c459e6d5a54f6575d806ae3feea69be9573631c8",
+  "size": 12702463
+}
